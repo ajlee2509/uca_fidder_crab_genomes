@@ -1,0 +1,6 @@
+*.bam
+*.pbi
+*.fastq.gz
+logs/
+00_raw_data/
+01_fastq/
